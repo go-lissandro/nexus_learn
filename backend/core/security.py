@@ -4,7 +4,7 @@ Toda requisição autentica o JWT e verifica se a sessão
 ainda está ativa no banco — revogação em tempo real.
 """
 from datetime import datetime, timedelta, timezone
-from jose import JWTError, jwt
+import jwt
 import bcrypt
 from fastapi import Depends, HTTPException, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
@@ -63,7 +63,7 @@ async def get_current_user(
         session_id: str = payload.get("session_id")
         if not user_id or not session_id:
             raise unauthorized
-    except JWTError:
+    except jwt.PyJWTError:
         raise unauthorized
 
     # Verificação central de sessão — revogação funciona aqui
