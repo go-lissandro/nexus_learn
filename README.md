@@ -40,3 +40,11 @@ DATABASE_URL=postgresql+asyncpg://postgres:postgres@localhost:5432/nexuslearn_te
 | Dashboard do aluno | **a fazer**: a rota `/` ainda é um placeholder |
 | Cursos e aulas | modelos prontos (`Course`, `Lesson`, `UserProgress`), faltam rotas e telas |
 | Badges e desafios | modelos prontos, faltam rotas e telas |
+
+## Autor
+
+Projeto de **Lissandro Miranda Rocha**, desenvolvedor full stack em Belo Horizonte.
+
+- Página do projeto: [NexusLearn — Lissandro Miranda Rocha](https://go-lissandro.github.io/projetos/nexus-learn/)
+- Portfólio: [Lissandro Miranda Rocha](https://go-lissandro.github.io/)
+- LinkedIn: [lissandro-miranda-rocha](https://www.linkedin.com/in/lissandro-miranda-rocha)
